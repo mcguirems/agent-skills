@@ -28,3 +28,7 @@ Browse installable skills, source files, and setup instructions. Each page lists
 - [Skills Website Publisher](skills-website-publisher.md) — Build and publish a standalone Netlify documentation site for an existing agent skill.
 
 **For AI agents** · [llms.txt](https://raw.githubusercontent.com/mcguirems/agent-skills/main/docs/skills/llms.txt) · [skills.json](https://raw.githubusercontent.com/mcguirems/agent-skills/main/docs/skills/skills.json)
+
+## License
+
+The skills are available under the [MIT License](https://github.com/mcguirems/agent-skills/blob/main/LICENSE).
