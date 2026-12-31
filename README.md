@@ -34,3 +34,7 @@ Agents can start from [llms.txt](docs/skills/llms.txt) or [skills.json](docs/ski
 ## Contributing to this repository
 
 See [AGENTS.md](AGENTS.md) for the layout and release checklist.
+
+## License
+
+The skills are available under the [MIT License](LICENSE).
