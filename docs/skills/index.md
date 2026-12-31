@@ -29,6 +29,8 @@ Browse installable skills, source files, and setup instructions. Each page lists
 
 **For AI agents** · [llms.txt](https://raw.githubusercontent.com/mcguirems/agent-skills/main/docs/skills/llms.txt) · [skills.json](https://raw.githubusercontent.com/mcguirems/agent-skills/main/docs/skills/skills.json)
 
+---
+
 ## License
 
 The skills are available under the [MIT License](https://github.com/mcguirems/agent-skills/blob/main/LICENSE).
