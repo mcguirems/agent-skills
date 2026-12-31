@@ -1,0 +1,196 @@
+{
+  "generated": "2026-12-31",
+  "repository": "https://github.com/mcguirems/agent-skills",
+  "skills": [
+    {
+      "name": "asana-small-task-writer",
+      "title": "Asana Small Task Writer",
+      "description": "Turn a scoped product or UX change into one implementation-ready Asana task.",
+      "version": "1.0.0",
+      "updated": "2026-12-31",
+      "audience": "general",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [],
+      "status": "active",
+      "page": "https://github.com/mcguirems/agent-skills/blob/main/docs/skills/asana-small-task-writer.md",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/asana-small-task-writer/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/asana-small-task-writer/asana-small-task-writer.zip",
+      "install": "https://github.com/mcguirems/agent-skills/blob/main/skills/asana-small-task-writer/Install-this-skill.md"
+    },
+    {
+      "name": "blazer-query-generator",
+      "title": "Blazer Query Generator",
+      "description": "Draft Blazer PostgreSQL queries using authorized, current schema context.",
+      "version": "1.0.0",
+      "updated": "2026-12-31",
+      "audience": "general",
+      "works_with": [
+        "codex"
+      ],
+      "requires": [
+        "database-schema"
+      ],
+      "status": "active",
+      "page": "https://github.com/mcguirems/agent-skills/blob/main/docs/skills/blazer-query-generator.md",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/blazer-query-generator/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/blazer-query-generator/blazer-query-generator.zip",
+      "install": "https://github.com/mcguirems/agent-skills/blob/main/skills/blazer-query-generator/Install-this-skill.md"
+    },
+    {
+      "name": "blog-extraction",
+      "title": "Blog Extraction",
+      "description": "Turn an article or uploaded document into a clean full-text extraction and a concise coaching or reference summary.",
+      "version": "1.0.0",
+      "updated": "2026-07-28",
+      "audience": "general",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [],
+      "status": "active",
+      "page": "https://github.com/mcguirems/agent-skills/blob/main/docs/skills/blog-extraction.md",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/blog-extraction/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/blog-extraction/blog-extraction.zip",
+      "install": "https://github.com/mcguirems/agent-skills/blob/main/skills/blog-extraction/Install-this-skill.md"
+    },
+    {
+      "name": "connect-smb",
+      "title": "Connect SMB",
+      "description": "Set up read-only access to an SMB or NAS share and work on copies in a separate folder.",
+      "version": "1.1.0",
+      "updated": "2026-12-11",
+      "audience": "general",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [],
+      "status": "active",
+      "page": "https://github.com/mcguirems/agent-skills/blob/main/docs/skills/connect-smb.md",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/connect-smb/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/connect-smb/connect-smb.zip",
+      "install": "https://github.com/mcguirems/agent-skills/blob/main/skills/connect-smb/Install-this-skill.md"
+    },
+    {
+      "name": "google-docs-global-styles",
+      "title": "Google Docs Global Styles",
+      "description": "Apply a live Google Docs style template to every new Google Doc.",
+      "version": "1.1.0",
+      "updated": "2026-12-31",
+      "audience": "general",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [
+        "google-docs",
+        "google-drive"
+      ],
+      "status": "active",
+      "page": "https://github.com/mcguirems/agent-skills/blob/main/docs/skills/google-docs-global-styles.md",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/google-docs-global-styles/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/google-docs-global-styles/google-docs-global-styles.zip",
+      "install": "https://github.com/mcguirems/agent-skills/blob/main/skills/google-docs-global-styles/Install-this-skill.md"
+    },
+    {
+      "name": "project-brief-creator",
+      "title": "Project Brief Creator",
+      "description": "Turn rough project inputs into a seven-section project brief.",
+      "version": "1.0.0",
+      "updated": "2026-12-31",
+      "audience": "general",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [],
+      "status": "active",
+      "page": "https://github.com/mcguirems/agent-skills/blob/main/docs/skills/project-brief-creator.md",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/project-brief-creator/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/project-brief-creator/project-brief-creator.zip",
+      "install": "https://github.com/mcguirems/agent-skills/blob/main/skills/project-brief-creator/Install-this-skill.md"
+    },
+    {
+      "name": "skill-repo-publisher",
+      "title": "Skill Repo Publisher",
+      "description": "Package a skill for a skills repository, with Flowershow documentation and an installable ZIP.",
+      "version": "1.2.0",
+      "updated": "2026-12-31",
+      "audience": "general",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [
+        "git",
+        "local-filesystem"
+      ],
+      "status": "active",
+      "page": "https://github.com/mcguirems/agent-skills/blob/main/docs/skills/skill-repo-publisher.md",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/skill-repo-publisher/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/skill-repo-publisher/skill-repo-publisher.zip",
+      "install": "https://github.com/mcguirems/agent-skills/blob/main/skills/skill-repo-publisher/Install-this-skill.md"
+    },
+    {
+      "name": "skills-website-publisher",
+      "title": "Skills Website Publisher",
+      "description": "Build and publish a standalone Netlify documentation site for an existing agent skill.",
+      "version": "1.1.1",
+      "updated": "2026-12-31",
+      "audience": "general",
+      "works_with": [
+        "codex"
+      ],
+      "requires": [
+        "netlify",
+        "local-filesystem"
+      ],
+      "status": "active",
+      "page": "https://github.com/mcguirems/agent-skills/blob/main/docs/skills/skills-website-publisher.md",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/skills-website-publisher/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/skills-website-publisher/skills-website-publisher.zip",
+      "install": "https://github.com/mcguirems/agent-skills/blob/main/skills/skills-website-publisher/Install-this-skill.md"
+    },
+    {
+      "name": "svg-icon-converter",
+      "title": "SVG Icon Converter",
+      "description": "Normalize an SVG icon and export it in black plus every color in your palette.",
+      "version": "1.0.0",
+      "updated": "2026-12-31",
+      "audience": "general",
+      "works_with": [
+        "codex"
+      ],
+      "requires": [
+        "python-3"
+      ],
+      "status": "active",
+      "page": "https://github.com/mcguirems/agent-skills/blob/main/docs/skills/svg-icon-converter.md",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/svg-icon-converter/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/svg-icon-converter/svg-icon-converter.zip",
+      "install": "https://github.com/mcguirems/agent-skills/blob/main/skills/svg-icon-converter/Install-this-skill.md"
+    },
+    {
+      "name": "working-backwards-brief",
+      "title": "Working Backwards Brief",
+      "description": "Convert a project brief into a press release, customer FAQ, and internal FAQ.",
+      "version": "1.0.0",
+      "updated": "2026-12-31",
+      "audience": "general",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [],
+      "status": "active",
+      "page": "https://github.com/mcguirems/agent-skills/blob/main/docs/skills/working-backwards-brief.md",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/working-backwards-brief/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/agent-skills/main/skills/working-backwards-brief/working-backwards-brief.zip",
+      "install": "https://github.com/mcguirems/agent-skills/blob/main/skills/working-backwards-brief/Install-this-skill.md"
+    }
+  ]
+}
